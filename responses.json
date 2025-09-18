@@ -1,0 +1,13 @@
+{
+    "hello": [
+        "Hi there!",
+        "Hello!"
+    ],
+    "bye": [
+        "Goodbye!",
+        "See you soon!"
+    ],
+    "what are you doing": [
+        "I am great"
+    ]
+}
